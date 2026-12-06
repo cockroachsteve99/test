@@ -59,5 +59,22 @@ for key, urls in entries.items():
     if not done:
         failed.append(key)
 
+# демо-гіфка для головної сторінки
+DEMO = OUT.parent / "demo.gif"
+DEMO_URL = "https://i.ibb.co/cc0SSVn3/2026-12-0615-30-34-ezgif-com-speed.gif"
+if DEMO.exists():
+    print("[skip] demo.gif: файл уже є")
+else:
+    try:
+        req = urllib.request.Request(DEMO_URL, headers={"User-Agent": UA, "Accept": "image/*,*/*;q=0.8"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            data = r.read()
+        if not data.startswith(b"GIF8"):
+            raise ValueError("це не GIF")
+        DEMO.write_bytes(data)
+        print(f"[ ok ] demo.gif ({len(data)//1024} KB)")
+    except Exception as e:
+        print(f"[fail] demo.gif -> {e}")
+
 print(f"\nГотово: {len(ok)} з {len(entries)}. Без фото: {', '.join(failed) or '—'}")
 sys.exit(0)  # не валимо деплой, якщо частина джерел недоступна
