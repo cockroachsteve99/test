@@ -234,6 +234,11 @@ body{background:#f4f7fa;color:var(--ink)}
 .demo-media{aspect-ratio:16/9;background:#eef3f8}
 .demo-media img{display:block;width:100%;height:100%;object-fit:contain}
 @media(max-width:560px){.home-demo{padding-top:48px}.demo-frame{border-radius:12px}.demo-bar{padding:8px 12px}}
+
+/* Гіфка в правій частині першого екрана */
+.hero-demo{display:block;width:100%;max-width:640px;margin-left:auto}
+.hero-demo .demo-frame{margin:0;max-width:none;border-radius:16px}
+@media(max-width:1050px){.hero-demo{max-width:100%;margin:8px 0 0}}
 </style>
 </head>
 <body>
@@ -257,21 +262,11 @@ body{background:#f4f7fa;color:var(--ink)}
    </div>
    <div class="hero-proof"><span><b>01</b> Схема мережі</span><span><b>02</b> Аналіз ризиків</span><span><b>03</b> План виправлень</span></div>
   </div>
-  <div class="hero-visual" aria-label="Приклади мережевого обладнання">
-   <div class="visual-glow"></div>
-   <div class="hero-device hero-router">
-    <div class="device-shot"><img src="https://i.ebayimg.com/images/g/-hgAAOSwpEFk4N0R/s-l1200.jpg" alt="TP-Link Archer AX55 Wi-Fi 6 router" loading="eager"><span class="shot-fallback"><img src="assets/device-router-placeholder.svg" alt=""><small>Схематична ілюстрація роутера · фото-приклад недоступне</small></span></div>
-    <div class="device-caption"><span>МОДЕЛЬ-ПРИКЛАД · РОУТЕР</span><b>TP-Link Archer AX55</b></div>
-   </div>
-   <div class="hero-device hero-camera">
-    <div class="device-shot"><img src="https://www.bogazicibilgisayar.com.tr/idea/fa/34/myassets/products/143/1768206325-da715b41c52c382ea0c3-1.png?revision=1775888783" data-alternates="https://i.ebayimg.com/images/g/5CkAAOSwmIxm4Bmn/s-l1200.jpg" alt="Фото-приклад Dahua IPC-HFW2441T-AS" loading="lazy"><span class="shot-fallback"><img src="assets/device-camera-placeholder.svg" alt=""><small>Схематична ілюстрація IP-камери · фото-приклад недоступне</small></span></div>
-    <div class="device-caption"><span>МОДЕЛЬ-ПРИКЛАД · КАМЕРА</span><b>Dahua IPC-HFW2441T-AS</b></div>
-   </div>
-   <div class="hero-device hero-switch">
-    <div class="device-shot"><img src="https://platincdn.com/3393/pictures/DXYDC16256_tp-link-omada-tl-sg2210mp-10port-gigabi.jpg" alt="Фото-приклад TP-Link Omada TL-SG2210MP" loading="lazy"><span class="shot-fallback"><img src="assets/device-switch-placeholder.svg" alt=""><small>Схематична ілюстрація комутатора · фото-приклад недоступне</small></span></div>
-    <div class="device-caption"><span>МОДЕЛЬ-ПРИКЛАД · КОМУТАТОР</span><b>TP-Link Omada TL-SG2210MP</b></div>
-   </div>
-   <div class="visual-tag"><span class="visual-tag-icon">✓</span><span><b>Network check</b><small>Вразливості · сегментація · доступ</small></span></div>
+  <div class="hero-demo">
+   <figure class="demo-frame">
+    <div class="demo-bar" aria-hidden="true"><i></i><i></i><i></i><span>NetGuard Studio</span></div>
+    <div class="demo-media"><img src="assets/demo.gif" alt="Демонстрація роботи NetGuard Studio" width="1920" height="1080" decoding="async" referrerpolicy="no-referrer" onerror="if(!this.dataset.f){this.dataset.f='1';this.src='https://i.ibb.co/cc0SSVn3/2026-12-0615-30-34-ezgif-com-speed.gif'}else{this.closest('.hero-demo').style.display='none'}"></div>
+   </figure>
   </div>
  </div>
  <div class="home-stats shell">
@@ -287,14 +282,6 @@ body{background:#f4f7fa;color:var(--ink)}
    <article class="tool-card"><div class="tool-icon">▦</div><span class="card-index">03 / PC AUDIT</span><h3>Аудит комп’ютера</h3><p>Перевір збірку будь-якого виробника: CPU, BIOS/UEFI, TPM, драйвери, мережу та шифрування диска.</p><button data-nav="pc" class="card-link">Перевірити ПК <span>→</span></button></article>
    <article class="tool-card"><div class="tool-icon">⌘</div><span class="card-index">04 / CONFIGURATION</span><h3>Конфігурації та обладнання</h3><p>Отримай початкові фрагменти налаштувань VLAN, фаєрвола й список обладнання для своєї схеми.</p><button data-nav="configs" class="card-link">Переглянути конфіги <span>→</span></button></article>
   </div>
- </section>
-
- <section class="home-demo shell" id="homeDemo">
-  <div class="section-heading"><div><div class="eyebrow dark">ДЕМО</div><h2>Подивись, як це працює</h2></div><p>Коротка демонстрація роботи NetGuard Studio.</p></div>
-  <figure class="demo-frame">
-   <div class="demo-bar" aria-hidden="true"><i></i><i></i><i></i><span>NetGuard Studio</span></div>
-   <div class="demo-media"><img src="assets/demo.gif" alt="Демонстрація роботи NetGuard Studio" width="1920" height="1080" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(!this.dataset.f){this.dataset.f='1';this.src='https://i.ibb.co/cc0SSVn3/2026-12-0615-30-34-ezgif-com-speed.gif'}else{this.closest('.home-demo').style.display='none'}"></div>
-  </figure>
  </section>
 
 <section class="home-how shell" id="homeHow">
