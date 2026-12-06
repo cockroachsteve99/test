@@ -1,4 +1,4 @@
-name: Deploy NetGuard to GitHub Pages
+name: Deploy NetKpp to GitHub Pages
 
 on:
   push:
