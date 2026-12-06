@@ -58,3 +58,8 @@
 `scripts/fetch_photos.py` завантажує їх автоматично; його запускає GitHub Actions перед кожним деплоєм.
 Щоб зберегти фото прямо в репозиторії: `python3 scripts/fetch_photos.py`, потім `git add assets/devices && git commit && git push`.
 Свій файл із тим самим ключем скрипт не перезаписує.
+
+## Демо-гіфка
+
+Показується на головній між «Інструментами» та «Як це працює». Джерело: `assets/demo.gif` (його завантажує `scripts/fetch_photos.py`),
+запасне — пряме посилання на ImgBB. Щоб замінити — поклади свій `assets/demo.gif`.
